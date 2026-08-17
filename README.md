@@ -19,9 +19,8 @@
 class Ajith:
 
     def __init__(self):
-        self.name = "Ajith A"
+        self.name = "Ajith "
         self.role = "Data Analyst"
-        self.location = "Chennai, Tamil Nadu, India"
 
         self.education = {
             "BCA": "Data Science",
